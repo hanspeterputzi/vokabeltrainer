@@ -825,7 +825,7 @@
   // Bei einer neuen Quelldatei diese Version hochzaehlen: laedt die App dann
   // einmalig neu mit SEED_WORDS, unabhaengig davon, was schon gespeichert war.
   const SEED_VERSION = "2026-12-13-haeufig";
-  const APP_VERSION = "2026-12-13-b"; // bei jeder Code-Aenderung hochzaehlen (Auto-Update)
+  const APP_VERSION = "2026-12-13-c"; // bei jeder Code-Aenderung hochzaehlen (Auto-Update)
 
   // Reihenfolge = Reihenfolge im Quelldokument (Italienisch_Vokabular_Italo),
   // dort bereits nach Wortarten sortiert. Jedes Wort traegt seine Wortart in "cat".
@@ -4464,28 +4464,6 @@
       ],
     },
     {
-      id: "haeufig",
-      title: "Häufigkeit",
-      explain:
-        "<h3>1 · Von <span class='ep'>sempre</span> bis <span class='ep'>mai</span></h3><ul><li><b>immer</b><span class='ex'><span class='ep'>sempre</span></span><span class='ex'><span class='ep'>Mangio sempre a casa.</span></span></li><li><b>oft</b><span class='ex'><span class='ep'>spesso</span></span><span class='ex'><span class='ep'>Vado spesso al cinema.</span></span></li><li><b>manchmal</b><span class='ex'><span class='ep'>qualche volta</span></span><span class='ex'><span class='ep'>Qualche volta bevo un caffè.</span></span></li><li><b>nicht oft</b><span class='ex'><span class='ep'>raramente</span></span><span class='ex'><span class='ep'>Mangio raramente la carne.</span></span></li><li><b>fast nie / selten</b><span class='ex'><span class='ep'>non&nbsp;…&nbsp;quasi&nbsp;mai</span></span><span class='ex'><span class='ep'>Non vado quasi mai al cinema.</span></span></li><li><b>nie</b><span class='ex'><span class='ep'>non&nbsp;…&nbsp;mai</span></span><span class='ex'><span class='ep'>Non bevo mai caffè.</span></span></li></ul><h3>2 · Verneinung mit <span class='ep'>mai</span></h3><ul><li><b>nie / fast nie = zwei Teile</b><span class='nt'><span class='ep'>non</span> steht vor dem Verb, <span class='ep'>mai</span> danach.</span><span class='ex'><span class='ep'>Non bevo mai caffè.</span></span><span class='ex'><span class='ep'>Non bevo quasi mai caffè.</span></span></li></ul><h3>3 · Stellung im Satz</h3><ul><li><b>Meist direkt nach dem Verb</b><span class='ex'><span class='ep'>Vado spesso al cinema.</span></span><span class='ex'><span class='ep'>Mangio sempre a casa.</span></span></li><li><b><span class='ep'>qualche volta</span> auch am Satzanfang</b><span class='ex'><span class='ep'>Qualche volta vado al cinema.</span></span></li></ul><p class='merk'>Merkhilfe: In <span class='ep'>raramente</span> steckt «rar» wie im Deutschen: rar = selten.</p>",
-      exercises: [
-        {"q": "Mangio ___ a casa. (immer)", "options": ["sempre", "mai", "raramente", "spesso"], "a": ["sempre"], "why": "immer = <span class='ep'>sempre</span>"},
-        {"q": "Vado ___ al cinema. (oft)", "options": ["spesso", "sempre", "raramente", "mai"], "a": ["spesso"], "why": "oft = <span class='ep'>spesso</span>"},
-        {"q": "Vado al cinema ___. (manchmal)", "options": ["qualche volta", "raramente", "sempre", "spesso"], "a": ["qualche volta"], "why": "manchmal = <span class='ep'>qualche volta</span>"},
-        {"q": "Vado ___ al cinema. (nicht oft)", "options": ["raramente", "spesso", "sempre", "qualche volta"], "a": ["raramente"], "why": "nicht oft = <span class='ep'>raramente</span>"},
-        {"q": "Non vado ___ al cinema. (fast nie)", "options": ["quasi mai", "mai quasi", "quasi sempre", "sempre"], "a": ["quasi mai"], "why": "fast nie = <span class='ep'>non quasi mai</span>"},
-        {"q": "Non bevo ___ caffè. (nie)", "options": ["mai", "sempre", "spesso", "raramente"], "a": ["mai"], "why": "nie = <span class='ep'>non mai</span>"},
-        {"q": "Luigi non lavora ___ la domenica. (nie)", "options": ["mai", "sempre", "spesso", "quasi sempre"], "a": ["mai"], "why": "nie = <span class='ep'>non mai</span>"},
-        {"q": "Wie heisst «immer» auf Italienisch?", "options": ["sempre", "spesso", "raramente", "mai"], "a": ["sempre"], "why": "immer = <span class='ep'>sempre</span>"},
-        {"q": "Wie heisst «oft» auf Italienisch?", "options": ["spesso", "sempre", "raramente", "mai"], "a": ["spesso"], "why": "oft = <span class='ep'>spesso</span>"},
-        {"q": "Wie heisst «manchmal» auf Italienisch?", "options": ["qualche volta", "spesso", "sempre", "raramente"], "a": ["qualche volta"], "why": "manchmal = <span class='ep'>qualche volta</span>"},
-        {"q": "Wie heisst «nicht oft» auf Italienisch?", "options": ["raramente", "spesso", "sempre", "qualche volta"], "a": ["raramente"], "why": "nicht oft = <span class='ep'>raramente</span>"},
-        {"q": "Wie heisst «Ich esse nie Fleisch.» auf Italienisch?", "options": ["Non mangio mai carne.", "Mangio non mai carne.", "Non mai mangio carne.", "Mangio carne non mai."], "a": ["Non mangio mai carne."], "why": "<span class='ep'>non</span> vor dem Verb, <span class='ep'>mai</span> danach: <span class='ep'>non mangio mai</span>"},
-        {"q": "Wie heisst «Ich gehe fast nie ins Kino.» auf Italienisch?", "options": ["Non vado quasi mai al cinema.", "Vado non quasi mai al cinema.", "Non vado mai quasi al cinema.", "Quasi non vado mai al cinema."], "a": ["Non vado quasi mai al cinema."], "why": "<span class='ep'>non</span> vor dem Verb, <span class='ep'>quasi mai</span> danach: <span class='ep'>non vado quasi mai</span>"},
-        {"q": "Wie heisst «Ich trinke immer Wasser.» auf Italienisch?", "options": ["Bevo sempre acqua.", "Non bevo sempre acqua.", "Bevo mai acqua.", "Sempre non bevo acqua."], "a": ["Bevo sempre acqua."], "why": "<span class='ep'>sempre</span> steht nach dem Verb, ohne <span class='ep'>non</span>: <span class='ep'>bevo sempre</span>"},
-      ],
-    },
-    {
       id: "qualche",
       title: "Qualche und tutto",
       explain:
@@ -4746,6 +4724,28 @@
         {"q": "Io ___ fatto la spesa.", "options": ["ho", "sono", "è", "hanno"], "a": ["ho"], "why": "Machen: <span class='ep'>avere</span>: <span class='ep'>ho fatto</span>"},
         {"q": "Maria e Daniela ___ rimaste a casa.", "options": ["sono", "hanno", "ho", "è"], "a": ["sono"], "why": "Bleiben: <span class='ep'>essere</span>: <span class='ep'>sono rimaste</span>"},
         {"q": "Welcher Satz heisst «Ich habe die Tür geschlossen.»?", "options": ["Ho chiuso la porta.", "Sono chiuso la porta.", "Ho aperto la porta.", "Non ho chiuso la porta."], "a": ["Ho chiuso la porta."], "why": "<span class='ep'>avere</span> + Partizip: <span class='ep'>Ho chiuso la porta.</span>"},
+      ],
+    },
+    {
+      id: "haeufig",
+      title: "Häufigkeit",
+      explain:
+        "<h3>1 · Von <span class='ep'>sempre</span> bis <span class='ep'>mai</span></h3><ul><li><b>immer</b><span class='ex'><span class='ep'>sempre</span></span><span class='ex'><span class='ep'>Mangio sempre a casa.</span></span></li><li><b>oft</b><span class='ex'><span class='ep'>spesso</span></span><span class='ex'><span class='ep'>Vado spesso al cinema.</span></span></li><li><b>manchmal</b><span class='ex'><span class='ep'>qualche volta</span></span><span class='ex'><span class='ep'>Qualche volta bevo un caffè.</span></span></li><li><b>nicht oft</b><span class='ex'><span class='ep'>raramente</span></span><span class='ex'><span class='ep'>Mangio raramente la carne.</span></span></li><li><b>fast nie / selten</b><span class='ex'><span class='ep'>non&nbsp;…&nbsp;quasi&nbsp;mai</span></span><span class='ex'><span class='ep'>Non vado quasi mai al cinema.</span></span></li><li><b>nie</b><span class='ex'><span class='ep'>non&nbsp;…&nbsp;mai</span></span><span class='ex'><span class='ep'>Non bevo mai caffè.</span></span></li></ul><h3>2 · Verneinung mit <span class='ep'>mai</span></h3><ul><li><b>nie / fast nie = zwei Teile</b><span class='nt'><span class='ep'>non</span> steht vor dem Verb, <span class='ep'>mai</span> danach.</span><span class='ex'><span class='ep'>Non bevo mai caffè.</span></span><span class='ex'><span class='ep'>Non bevo quasi mai caffè.</span></span></li></ul><h3>3 · Stellung im Satz</h3><ul><li><b>Meist direkt nach dem Verb</b><span class='ex'><span class='ep'>Vado spesso al cinema.</span></span><span class='ex'><span class='ep'>Mangio sempre a casa.</span></span></li><li><b><span class='ep'>qualche volta</span> auch am Satzanfang</b><span class='ex'><span class='ep'>Qualche volta vado al cinema.</span></span></li></ul><p class='merk'>Merkhilfe: In <span class='ep'>raramente</span> steckt «rar» wie im Deutschen: rar = selten.</p>",
+      exercises: [
+        {"q": "Mangio ___ a casa. (immer)", "options": ["sempre", "mai", "raramente", "spesso"], "a": ["sempre"], "why": "immer = <span class='ep'>sempre</span>"},
+        {"q": "Vado ___ al cinema. (oft)", "options": ["spesso", "sempre", "raramente", "mai"], "a": ["spesso"], "why": "oft = <span class='ep'>spesso</span>"},
+        {"q": "Vado al cinema ___. (manchmal)", "options": ["qualche volta", "raramente", "sempre", "spesso"], "a": ["qualche volta"], "why": "manchmal = <span class='ep'>qualche volta</span>"},
+        {"q": "Vado ___ al cinema. (nicht oft)", "options": ["raramente", "spesso", "sempre", "qualche volta"], "a": ["raramente"], "why": "nicht oft = <span class='ep'>raramente</span>"},
+        {"q": "Non vado ___ al cinema. (fast nie)", "options": ["quasi mai", "mai quasi", "quasi sempre", "sempre"], "a": ["quasi mai"], "why": "fast nie = <span class='ep'>non quasi mai</span>"},
+        {"q": "Non bevo ___ caffè. (nie)", "options": ["mai", "sempre", "spesso", "raramente"], "a": ["mai"], "why": "nie = <span class='ep'>non mai</span>"},
+        {"q": "Luigi non lavora ___ la domenica. (nie)", "options": ["mai", "sempre", "spesso", "quasi sempre"], "a": ["mai"], "why": "nie = <span class='ep'>non mai</span>"},
+        {"q": "Wie heisst «immer» auf Italienisch?", "options": ["sempre", "spesso", "raramente", "mai"], "a": ["sempre"], "why": "immer = <span class='ep'>sempre</span>"},
+        {"q": "Wie heisst «oft» auf Italienisch?", "options": ["spesso", "sempre", "raramente", "mai"], "a": ["spesso"], "why": "oft = <span class='ep'>spesso</span>"},
+        {"q": "Wie heisst «manchmal» auf Italienisch?", "options": ["qualche volta", "spesso", "sempre", "raramente"], "a": ["qualche volta"], "why": "manchmal = <span class='ep'>qualche volta</span>"},
+        {"q": "Wie heisst «nicht oft» auf Italienisch?", "options": ["raramente", "spesso", "sempre", "qualche volta"], "a": ["raramente"], "why": "nicht oft = <span class='ep'>raramente</span>"},
+        {"q": "Wie heisst «Ich esse nie Fleisch.» auf Italienisch?", "options": ["Non mangio mai carne.", "Mangio non mai carne.", "Non mai mangio carne.", "Mangio carne non mai."], "a": ["Non mangio mai carne."], "why": "<span class='ep'>non</span> vor dem Verb, <span class='ep'>mai</span> danach: <span class='ep'>non mangio mai</span>"},
+        {"q": "Wie heisst «Ich gehe fast nie ins Kino.» auf Italienisch?", "options": ["Non vado quasi mai al cinema.", "Vado non quasi mai al cinema.", "Non vado mai quasi al cinema.", "Quasi non vado mai al cinema."], "a": ["Non vado quasi mai al cinema."], "why": "<span class='ep'>non</span> vor dem Verb, <span class='ep'>quasi mai</span> danach: <span class='ep'>non vado quasi mai</span>"},
+        {"q": "Wie heisst «Ich trinke immer Wasser.» auf Italienisch?", "options": ["Bevo sempre acqua.", "Non bevo sempre acqua.", "Bevo mai acqua.", "Sempre non bevo acqua."], "a": ["Bevo sempre acqua."], "why": "<span class='ep'>sempre</span> steht nach dem Verb, ohne <span class='ep'>non</span>: <span class='ep'>bevo sempre</span>"},
       ],
     },
   ];
